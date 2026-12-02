@@ -14,11 +14,24 @@ The website is deployed through the existing **Cloudflare Pages** project `mdiso
 
 Source files:
 - `index.html`: company homepage and product summaries.
+- `jamtronome/index.html`, `jamtronome/en/index.html`: Korean and English Jamtronome product landing pages with reciprocal hreflang, self-canonical, metadata, SoftwareApplication JSON-LD, group setup and FAQ.
+- `jamtronome/style.css`: shared responsive product page style.
+- `robots.txt`, `sitemap.xml`: public crawler access and URL discovery.
 - `app-ads.txt`: AdMob authorized seller declaration (do not modify without verifying the publisher account).
 - `.nojekyll`: compatibility with GitHub Pages.
 - `README.md`: site documentation.
 
 The prior instructions describing GitHub Pages as the primary deployment site are historical and have been superseded by Cloudflare Pages.
+
+## Jamtronome product pages and search discovery
+
+- Korean: https://mdisoft.pages.dev/jamtronome/
+- English: https://mdisoft.pages.dev/jamtronome/en/
+- Sitemap: https://mdisoft.pages.dev/sitemap.xml
+
+Static HTML content does not require JavaScript or sign-in. Keep both localized pages aligned with released app capabilities; no unverified ratings, latency guarantees or unreleased player. The conceptual device illustration is not an app screenshot. SoftwareApplication markup deliberately omits unknown reviews/ratings; Google app rich-result eligibility is not guaranteed.
+
+After deployment, verify URLs return HTTP 200 and matching content, then use Google Search Console URL-prefix property `https://mdisoft.pages.dev/` to submit `sitemap.xml` and request indexing of the two product pages. Search indexing and ranking are not guaranteed. Existing app-ads.txt and ScoreBinder privacy policy must remain unchanged.
 
 ## ScoreBinder Privacy Policy
 
