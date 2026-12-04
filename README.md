@@ -5,7 +5,7 @@ Official bilingual developer website for **MDI Soft**, published at https://mdis
 ## Products
 
 - **Jamtronome:** Android metronome for individual practice and nearby synchronized rehearsals. Released on Google Play. [Google Play](https://play.google.com/store/apps/details?id=com.mankko.jamtronome).
-- **ScoreBinder:** Android offline PDF/image sheet music viewer, album library, flexible page layouts and Bluetooth HID page turning. **Preparing for Google Play release**.
+- **ScoreBinder:** Android offline PDF/image sheet music viewer, album library, flexible page layouts and Bluetooth HID page turning. Released on Google Play. [Google Play](https://play.google.com/store/apps/details?id=com.mdisoft.scorebinder).
 - **Stem Lab:** Windows stem separation, analysis and music practice tools. [Stem Lab Free releases](https://github.com/Mankko/stem-lab-releases).
 
 ## Deployment
@@ -16,6 +16,8 @@ Source files:
 - `index.html`: company homepage and product summaries.
 - `jamtronome/index.html`, `jamtronome/en/index.html`: Korean and English Jamtronome product landing pages with reciprocal hreflang, self-canonical, metadata, SoftwareApplication JSON-LD, group setup and FAQ.
 - `jamtronome/style.css`: shared responsive product page style.
+- `scorebinder/index.html`, `scorebinder/en/index.html`: Korean and English ScoreBinder product landing pages, reciprocal hreflang, self-canonical, SoftwareApplication JSON-LD, feature guide and FAQ.
+- `scorebinder/style.css`: responsive product styling based on Jamtronome.
 - `robots.txt`, `sitemap.xml`: public crawler access and URL discovery.
 - `app-ads.txt`: AdMob authorized seller declaration (do not modify without verifying the publisher account).
 - `.nojekyll`: compatibility with GitHub Pages.
@@ -33,6 +35,14 @@ Static HTML content does not require JavaScript or sign-in. Keep both localized 
 
 After deployment, verify URLs return HTTP 200 and matching content, then use Google Search Console URL-prefix property `https://mdisoft.pages.dev/` to submit `sitemap.xml` and request indexing of the two product pages. Search indexing and ranking are not guaranteed. Existing app-ads.txt and ScoreBinder privacy policy must remain unchanged.
 
+## ScoreBinder product pages
+
+- Korean: https://mdisoft.pages.dev/scorebinder/
+- English: https://mdisoft.pages.dev/scorebinder/en/
+- Google Play: https://play.google.com/store/apps/details?id=com.mdisoft.scorebinder
+
+Published source for the alpha116 release (2026-12-04); actual Cloudflare deployment and search indexing require independent verification. Hero artwork is an original conceptual diagram, not a screenshot. Content covers released offline library, viewer, annotations, bookmarks, practice audio and backup capabilities. Keep both translations in sync. After deployment, verify both URLs and submit the updated sitemap in Search Console.
+
 ## ScoreBinder Privacy Policy
 
 Public bilingual policy: https://mdisoft.pages.dev/scorebinder-privacy-policy.html. The page discloses local sheet music storage, exported ZIP backups, Google Mobile Ads/UMP data handling, retention/deletion, privacy contact and security practices. Linked from the ScoreBinder product card and footer.
@@ -48,4 +58,4 @@ The public seller declaration is served at https://mdisoft.pages.dev/app-ads.txt
 - Do not commit passwords, signing keys, private data, or AdMob account secrets to this repository.
 - **Android APK/AAB builds and tests are local-only** in their respective Windows development folders; no GitHub Actions Android builds may be introduced for ScoreBinder.
 - Updating this static homepage through Git does not constitute building, signing, or publishing an Android app.
-- ScoreBinder's Play link will be added after its public store listing is actually available.
+- ScoreBinder's Play link is included in the homepage and both localized product pages.
