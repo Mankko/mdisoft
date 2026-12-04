@@ -18,6 +18,7 @@ Source files:
 - `jamtronome/style.css`: shared responsive product page style.
 - `scorebinder/index.html`, `scorebinder/en/index.html`: Korean and English ScoreBinder product landing pages, reciprocal hreflang, self-canonical, SoftwareApplication JSON-LD, feature guide and FAQ.
 - `scorebinder/style.css`: responsive product styling based on Jamtronome.
+- `scorebinder/assets/`: localized phone and tablet promotional images (WebP).
 - `robots.txt`, `sitemap.xml`: public crawler access and URL discovery.
 - `app-ads.txt`: AdMob authorized seller declaration (do not modify without verifying the publisher account).
 - `.nojekyll`: compatibility with GitHub Pages.
@@ -41,7 +42,7 @@ After deployment, verify URLs return HTTP 200 and matching content, then use Goo
 - English: https://mdisoft.pages.dev/scorebinder/en/
 - Google Play: https://play.google.com/store/apps/details?id=com.mdisoft.scorebinder
 
-Published source for the alpha116 release (2026-12-04); actual Cloudflare deployment and search indexing require independent verification. Hero artwork is an original conceptual diagram, not a screenshot. Content covers released offline library, viewer, annotations, bookmarks, practice audio and backup capabilities. Keep both translations in sync. After deployment, verify both URLs and submit the updated sitemap in Search Console.
+Published source for the alpha116 release (2026-12-04); actual Cloudflare deployment and search indexing require independent verification. The hero and galleries use the developer-supplied localized Google Play promotional images containing actual app screenshots. Sixteen selected phone and tablet images are optimized as WebP (long edge 1440px) in `scorebinder/assets/`. Images are displayed uncropped with localized alternative text and click-through larger views. Content covers released offline library, viewer, annotations, bookmarks, practice audio and backup capabilities. Keep both translations in sync. After deployment, verify both URLs and submit the updated sitemap in Search Console.
 
 ## ScoreBinder Privacy Policy
 
