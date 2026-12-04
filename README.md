@@ -16,7 +16,7 @@ Source files:
 - `index.html`: company homepage and product summaries.
 - `jamtronome/index.html`, `jamtronome/en/index.html`: Korean and English Jamtronome product landing pages with reciprocal hreflang, self-canonical, metadata, SoftwareApplication JSON-LD, group setup and FAQ.
 - `jamtronome/style.css`: shared responsive product page style.
-- `jamtronome/assets/app-icon.webp`: actual app icon copied from the Jamtronome Android repository.
+- `jamtronome/assets/`: actual app icon copied from the Android repository, plus localized Korean and English promotional screenshots and feature banners.
 - `scorebinder/index.html`, `scorebinder/en/index.html`: Korean and English ScoreBinder product landing pages, reciprocal hreflang, self-canonical, SoftwareApplication JSON-LD, feature guide and FAQ.
 - `scorebinder/style.css`: responsive product styling based on Jamtronome.
 - `scorebinder/assets/`: localized phone and tablet promotional images (WebP).
@@ -33,7 +33,7 @@ The prior instructions describing GitHub Pages as the primary deployment site ar
 - English: https://mdisoft.pages.dev/jamtronome/en/
 - Sitemap: https://mdisoft.pages.dev/sitemap.xml
 
-Static HTML content does not require JavaScript or sign-in. Keep both localized pages aligned with released app capabilities; no unverified ratings, latency guarantees or unreleased player. The expanded product pages (2026-12-04) include six feature cards, an illustrated subdivision guide, four-step group setup, wired/Bluetooth/speaker guidance, troubleshooting and eight FAQs in both languages. The app icon is an actual app asset; the connection and rhythm diagrams are illustrations, not screenshots. The older October UI captures were not published because they no longer match the current UI. Subdivisions are described as version-dependent pending release confirmation. SoftwareApplication markup deliberately omits unknown reviews/ratings; Google app rich-result eligibility is not guaranteed.
+Static HTML content does not require JavaScript or sign-in. Keep both localized pages aligned with released app capabilities; no unverified ratings, latency guarantees or unreleased player. The expanded product pages (2026-12-04) include six feature cards, an illustrated subdivision guide, four-step group setup, wired/Bluetooth/speaker guidance, troubleshooting and eight FAQs in both languages. The app icon is an actual app asset; the connection and rhythm diagrams are illustrations, not screenshots. The pages also include the developer-supplied October 2026 promotional artwork: eight phone images and one feature banner per language, optimized as 18 uncropped WebP assets in `jamtronome/assets/`. Galleries explicitly disclose that the current design and some settings may differ. Images open in a larger view; the localized banner is used as the social preview. Subdivisions are described as version-dependent pending release confirmation. SoftwareApplication markup deliberately omits unknown reviews/ratings; Google app rich-result eligibility is not guaranteed.
 
 After deployment, verify URLs return HTTP 200 and matching content, then use Google Search Console URL-prefix property `https://mdisoft.pages.dev/` to submit `sitemap.xml` and request indexing of the two product pages. Search indexing and ranking are not guaranteed. Existing app-ads.txt and ScoreBinder privacy policy must remain unchanged.
 
